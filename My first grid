@@ -1,0 +1,58 @@
+<doctype html>
+<head>
+    <title>My Hobby Card</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+<style>
+    body {
+        background-color: #ffebab;
+        font-family: Arial, sans-serif;
+        padding:30px 15px;
+    }
+    h1 {
+        color: #ff9900;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .hobby-card {
+        background-color: #fdfcb3;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .hobby-card h3 {
+        color: #ff6600;
+        margin-bottom: 15px;
+    }   
+
+</style>
+</head>
+
+<body>
+    <h1>My Hobby Card</h1>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="hobby-card">
+                    <h3>Playing The Violin</h3>
+                    <p>Playing the violin allows me to express myself through music and connect with others on a deeper level.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="hobby-card">
+                    <h3>Chess</h3>
+                    <p>Playing chess helps me develop strategic thinking and problem-solving skills.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="hobby-card">
+                    <h3>Playing Minecraft</h3>
+                    <p>Playing Minecraft allows me to build and explore virtual worlds with my friends.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+        </doctype html>

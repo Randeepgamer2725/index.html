@@ -1,0 +1,34 @@
+<doctype html>
+    <head>
+        <title>My Hobby Hub</title>
+        <link rel="stylesheet" 
+        href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+        
+                        
+    
+                        
+       
+        <body>
+            <div class="container-fluid bg-primary text-white text-center">
+                <h1>My Hobby Hub</h1>
+                <p>My hobbies are my passion</p>    
+                
+            </div>      
+            <div class="container-fluid bg-light text-dark text-center">
+                <h2>Gaming </h2>
+                <p>Gaming is a great way to unwind and have fun! I love playing video games with my friends.</p>
+                <div class="bg-warning text-dark p-3">
+                    <p><strong>Violin</strong> is a beautiful instrument that requires practice and dedication.</p>
+                </div>
+            </div>
+            <div class="bg-info text-white p-3">
+                <p><strong>Chess</strong> is a strategic game that enhances critical thinking skills.</p>
+            </div>
+            <div class="bg-danger text-white p-3">
+                <p><strong>Swimming</strong> is a great full-body workout that improves cardiovascular health.</p>
+            </div>
+            <div class="bg-light border border-dark p-3 my-3">
+                <p><strong>Piano</strong> is a versatile instrument that can be played in various styles and genres.</p>
+            </div>
+        </body>
+        </head><doctype html>

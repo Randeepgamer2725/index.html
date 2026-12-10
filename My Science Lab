@@ -1,0 +1,89 @@
+<!DOCType html>
+<html>
+    <head>
+        <title>My Science Lab</title>
+        <link rel="stylesheet" 
+        href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+        >
+        
+        <style>
+            h2 {
+                color: #062833;
+                font-size: 24px;
+                margin-top: 30px;
+                margin-bottom: 15px;
+                text-color: #062833;
+            }
+            body{background-color: #d3feff;
+            font-family: Arial, sans-serif;
+
+            }
+            .jumbotron{
+                background-color: #00bfff;
+                color: white;
+                text-align: center;
+                border-left: 6px solid #46c3ec;
+            }
+            .jumbotron h1{
+                font-size: 48px;
+                margin-bottom: 20px;
+            }
+            .section-title{color: #48b6db;
+                font-size: 24px;
+                margin-top: 30px;
+                margin-bottom: 15px;
+
+            }
+            p{
+                font-size: 18px;
+                line-height: 1.6;
+                font-weight: bold;
+                margin-bottom: 5px;
+                color:cornflowerblue
+            }
+        </style>
+        </head>
+        <body>
+            <div class="jumbotron jumboton-fluid">
+                <div class="comtainer"></div>
+                <h1>My Science Lab</h1>
+                <p>Exploring the wonders of science through experiments and discoveries.</p>
+                </div>
+            <div>
+            <button class="btn btn-primary">Chemistry</button>
+            <button class="btn btn-success">Physics</button>
+            <button class="btn btn-warning">Biology</button>    
+            <button class="btn btn-danger">Astronomy</button>
+            </div>
+            <div class="Container">
+                <h2 class="section-title">Experiments Completed<span class="badge badge-danger">4</span></h2>
+            </div>
+            <p>Chemistry<span class="badge badge-primary">Experiments</span></p>
+            <p>Physics<span class="badge badge-success">Experiments</span></p>
+            <p>Biology<span class="badge badge-warning">Experiments</span></p>
+            <p>Astronomy<span class="badge badge-danger">Experiments</span></p>
+            <h2 class="section-title">Research Progress</h2>
+            <p>Chemistry</p><div class="progress mb-3">
+                <div class="progress-bar bg-primary" style="width: 70%">
+                </div>
+            </div>
+            <p>Physics</p><div class="progress mb-3">
+                <div class="progress-bar bg-success" style="width: 50%">
+                </div>
+            </div>
+            <p>Biology</p><div class="progress mb-3">
+                <div class="progress-bar bg-warning" style="width: 30%">
+                </div>
+            </div>
+            <p>Astronomy</p><div class="progress mb-3">
+                <div class="progress-bar bg-danger" style="width: 10%">
+                </div>
+            </div>  
+            <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+            <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+
+            
+        </body>
+        <doctype html>
